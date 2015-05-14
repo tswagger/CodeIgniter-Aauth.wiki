@@ -2,7 +2,8 @@ Error messages are used to warn the user when something went wrong.  Info messag
 
 Aauth supports both built-in error and info messages, and user-defined errors.
 
->For example, if you are trying to send a private message to yourself, you will get an error. 
+>For example, if you are trying to send a private message to yourself, you will get an error.
+
 >Another example: if you try to create a group that already exists, you will get a "Group Exists" error.
 
 Note: However, errors are not fatal and do not stop execution of the code.
